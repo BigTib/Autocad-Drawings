@@ -8,4 +8,8 @@
 - Layer management (Separate layers for walls, wire, symbols, text, etc)
 - Reusable symbols
 - Exporting drawings to PDF and PNG
-  
+- Title Blocks
+
+## Drawings
+
+| Preview | Drawing | Description |
