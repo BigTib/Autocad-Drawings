@@ -14,7 +14,7 @@
 
 | Preview | Drawing | Description |
 
-[FLOOR PLAN] <img width="2056" height="1454" alt="Room Floor Plan Wiring Preview" src="https://github.com/user-attachments/assets/5bba01e3-d9b5-42bb-bd1a-8195cb459637" /> | [FLOOR PLAN] ([Residential Room Wiring Plan](https://github.com/BigTib/Autocad-Drawings/tree/main/Residential%20Room%20Wiring%20Plan)) | Created from measurements from my own room for practice.
+**RESIDENTIAL ROOM WIRING PLAN** [FLOOR PLAN] <img width="2056" height="1454" alt="Room Floor Plan Wiring Preview" src="https://github.com/user-attachments/assets/5bba01e3-d9b5-42bb-bd1a-8195cb459637" /> | [FLOOR PLAN] ([Residential Room Wiring Plan](https://github.com/BigTib/Autocad-Drawings/tree/main/Residential%20Room%20Wiring%20Plan)) | Created from measurements from my own room for practice.
 
 ## Software
 
