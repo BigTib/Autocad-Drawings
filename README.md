@@ -24,9 +24,13 @@
 ## Viewing files
 
 You don't need AutoCAD installed to see the drawings you can just open the PNG and PDF in each folder
-
 To see the .dwg files however you will need:
 - AutoCAD
 - DWG TrueView (which is free)
+- Autodesk Viewer (Free and in browser)
+
+## About Me
+
+First year electrical engineering student at SJSU, learning AutoCAD to help prepare for internships
 - Autodesk Viewer (Also free, no download)
    
